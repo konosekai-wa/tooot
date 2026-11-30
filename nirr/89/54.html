@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>声に出すことは離力の準備になるか ― 数を唱える条件と離力を出すまでの時間 ― ― 国立離力研究所</title>
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font);font-size:17px;line-height:1.85;letter-spacing:.02em}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header.site{background:var(--head-bg);color:var(--head-fg);border-bottom:var(--head-border)}
+header.site .wrap{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;padding-top:18px;padding-bottom:16px}
+header.site .brand{color:var(--head-fg);font-size:22px;font-weight:600;letter-spacing:.12em;font-family:var(--brand-font)}
+header.site .tag{font-size:13px;letter-spacing:.2em;opacity:.8}
+nav.crumbs{font-size:13px;color:var(--muted);border-bottom:1px solid var(--rule)}
+nav.crumbs .wrap{padding-top:8px;padding-bottom:8px}
+nav.crumbs a{color:var(--muted)}
+main{padding:28px 0 48px}
+.kind{margin:0 0 6px;font-size:13px;letter-spacing:.3em;color:var(--muted)}
+h1{font-size:26px;line-height:1.5;margin:0 0 8px;font-weight:600;letter-spacing:.03em;font-family:var(--title-font)}
+.sub{margin:0 0 20px;color:var(--muted);font-size:15px}
+h2{font-size:18px;margin:34px 0 10px;padding-bottom:4px;border-bottom:1px solid var(--rule);font-weight:600;letter-spacing:.08em}
+h3{font-size:16px;margin:24px 0 6px;font-weight:600}
+p{margin:0 0 1em;text-align:justify}
+dl.meta{display:grid;grid-template-columns:max-content 1fr;gap:4px 18px;margin:0 0 26px;padding:14px 18px;border:1px solid var(--rule);background:var(--panel);font-size:15px}
+dl.meta dt{color:var(--muted);white-space:nowrap}
+dl.meta dd{margin:0}
+.tbl{overflow-x:auto;margin:14px 0 18px}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{padding:9px 12px;border-bottom:1px solid var(--rule);vertical-align:top;line-height:1.5}
+thead th{border-top:2px solid var(--fg);border-bottom:1px solid var(--fg);font-weight:400;font-size:14px;color:var(--muted);text-align:left}
+td.r,th.r{text-align:right;white-space:nowrap}
+td.c,th.c{text-align:center}
+tr.sum td{border-top:1px solid var(--fg);border-bottom:2px solid var(--fg);font-weight:600}
+td.r{font-variant-numeric:tabular-nums}
+.note{font-size:13.5px;color:var(--muted);line-height:1.7;margin:0 0 16px}
+.note p{margin:0;padding-left:3.2em;text-indent:-3.2em;text-align:left}
+.tadashigaki{font-size:13.5px;color:var(--muted);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:8px 2px;margin:8px 0 20px}
+.tadashigaki p{margin:0}
+.box{border:1px solid var(--accent);background:var(--panel);padding:14px 18px;margin:24px 0;font-size:15px}
+.box p{margin:0}
+figure{margin:22px 0}
+figure img{display:block;max-width:100%;height:auto;margin:0 auto;border:var(--fig-border);background:var(--fig-bg);padding:var(--fig-pad)}
+figcaption{font-size:13.5px;color:var(--muted);margin-top:8px;line-height:1.6}
+ol,ul{padding-left:1.6em;margin:0 0 1em}
+ol li,ul li{margin:2px 0}
+hr{border:0;border-top:1px solid var(--rule);margin:28px 0}
+ul.list{list-style:none;padding:0;margin:0}
+ul.list li{border-bottom:1px solid var(--rule);padding:14px 0}
+ul.list .k{font-size:12px;letter-spacing:.25em;color:var(--muted);margin-right:10px}
+ul.list .t{font-size:17px}
+ul.list .y{font-size:13px;color:var(--muted);margin-left:10px;white-space:nowrap}
+figure.chart{margin:18px 0 22px;padding:12px 8px 6px;border:1px solid var(--rule);background:var(--panel)}
+figure.chart svg text{font-family:inherit}
+.buy{margin:26px 0 10px}
+.buy a{display:inline-block;background:var(--accent);color:#fff;padding:12px 34px;font-size:16px;letter-spacing:.2em;border-radius:3px}
+.buy a:hover{text-decoration:none;opacity:.9}
+.buy p{margin:0}
+.cart{border:1px solid var(--rule);background:var(--panel);padding:18px 20px;margin:18px 0}
+.cart p{margin:0 0 .6em}
+.cart p:last-child{margin:0}
+footer.site{border-top:1px solid var(--rule);font-size:12.5px;color:var(--muted)}
+footer.site .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:28px}
+footer.site a.mark{color:var(--muted);opacity:.55;font-size:12px;padding:6px 8px}
+footer.site a.mark:hover{opacity:1;text-decoration:none}
+/* 古文書の縦書き（第5回） */
+.kosho{background:#e9e1cc;color:#2a251d;font-family:"Hiragino Mincho ProN","Yu Mincho",serif;padding:28px 24px;margin:8px 0 24px;display:flex;flex-direction:row-reverse;gap:22px;overflow-x:auto;box-shadow:inset 0 0 40px rgba(120,90,40,.18)}
+.kosho .v{writing-mode:vertical-rl;text-orientation:upright;font-size:15px;color:#6a5d48;letter-spacing:.1em;max-height:440px}
+.kosho .v.big{font-size:28px;color:#2a251d;letter-spacing:.06em;line-height:1.5}
+.viewer{background:#1e1f21;margin:6px 0 22px}
+.viewer .vt{display:flex;flex-wrap:wrap;gap:6px 20px;padding:9px 14px;background:#2b2c2f;color:#bbb;font-size:13.5px}
+.viewer .vt span:nth-last-child(2){margin-left:auto}
+.viewer img{display:block;width:100%;height:auto}
+.viewer .th{display:flex;gap:8px;padding:10px 14px}
+.viewer .th i{width:72px;height:40px;background:#cdbf9c}.viewer .th i:first-child{outline:2px solid #4c8bd6}
+.honkoku{background:#f6f4ee;border:1px solid var(--rule);padding:16px 20px;font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:17px;line-height:2}
+/* 紙の資料（第1回の直した後の画面に合わせた。11月20日） */
+.sheet{background:#55595e;padding:14px 18px 22px;margin:6px 0 28px;border-radius:2px}
+.sheet .vt{display:flex;flex-wrap:wrap;gap:4px 18px;color:#e3e5e8;font-family:"Hiragino Sans",sans-serif;font-size:12.5px;margin:0 0 12px;letter-spacing:.02em}
+.sheet .vt span:nth-child(2){margin-left:auto}
+.paper{background:#f3f2ee;color:#1c1e21;font-family:"Hiragino Mincho ProN","Yu Mincho",serif;padding:34px 42px 22px;box-shadow:0 6px 24px rgba(0,0,0,.35);font-size:16px;line-height:1.75;letter-spacing:.02em}
+.paper .hd{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #1c1e21;padding-bottom:6px;margin-bottom:16px;font-size:13.5px;letter-spacing:.06em}
+.paper .sec{font-size:16px;margin:0 0 4px}
+.paper .tno{font-size:21px;font-weight:600;line-height:1.5;margin:0 0 6px}
+.paper .tno b{margin-right:.8em}
+.paper .unit{text-align:right;font-size:13.5px;margin:0 0 4px}
+.paper table{font-size:15.5px;font-variant-numeric:tabular-nums}
+.paper thead th{color:#1c1e21;border-top:2px solid #1c1e21;border-bottom:1px solid #1c1e21;font-size:14px}
+.paper th,.paper td{border-bottom-color:#b9b6ad}
+.paper tr.sum td{border-top-color:#1c1e21;border-bottom-color:#1c1e21}
+.paper .note{color:#2a2c2f;font-size:13.5px;margin-top:10px}
+.paper .pg{text-align:center;font-size:13px;margin-top:16px;letter-spacing:.2em}
+.paper p{text-indent:1em}
+.paper .stampbox{display:inline-block;border:2.5px solid #c8432b;color:#c8432b;padding:2px 10px;font-weight:700;letter-spacing:.2em;transform:rotate(-3deg);font-size:14px}
+.paper .formhd{text-align:center;font-size:22px;letter-spacing:.3em;margin:6px 0 12px}
+.paper .formkv{display:grid;grid-template-columns:max-content 1fr max-content 1fr;gap:4px 14px;font-size:14.5px;border-bottom:1px solid #b9b6ad;padding-bottom:8px;margin-bottom:8px}
+.paper .judge{display:flex;align-items:center;gap:18px;margin-top:12px;font-size:14px}
+.paper .judge b{border:1.5px solid #1c1e21;padding:4px 18px;letter-spacing:.4em;font-size:18px}
+.paper .toc td.p{text-align:right;white-space:nowrap}
+.paper .kw{font-size:14px;margin-top:12px}
+.paper .ft{display:flex;justify-content:space-between;border-top:1px solid #b9b6ad;margin-top:14px;padding-top:6px;font-size:13px}
+@media (max-width:560px){.paper{padding:22px 18px 16px}.paper .formkv{grid-template-columns:max-content 1fr}.sheet{padding:10px 8px 14px}}
+@media (max-width:560px){body{font-size:16px}h1{font-size:22px}dl.meta{grid-template-columns:1fr;gap:0}dl.meta dt{margin-top:6px}dl.meta dd{margin-bottom:2px}th,td{padding:8px 8px;font-size:15px}}
+
+:root{--bg:#fff;--fg:#1f2328;--muted:#5d646d;--rule:#d5d9de;--panel:#f4f6f8;--accent:#4a3f73;--link:#4a3f73;
+--head-bg:#fff;--head-fg:#1f2328;--head-border:1px solid #d5d9de;--font:"Hiragino Mincho ProN","Yu Mincho","Hiragino Mincho Pro","MS PMincho",serif;--brand-font:"Hiragino Mincho ProN","Yu Mincho","Hiragino Mincho Pro","MS PMincho",serif;--title-font:"Hiragino Mincho ProN","Yu Mincho","Hiragino Mincho Pro","MS PMincho",serif;--fig-border:0;--fig-bg:transparent;--fig-pad:0}
+header.site .brand{letter-spacing:.25em}
+header.site{border-top:4px solid #31527a}
+h1{font-size:24px;line-height:1.6}
+h2{border-bottom:1px solid var(--accent);letter-spacing:.3em;font-size:16px}
+dl.meta{border:0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);background:transparent;padding:14px 4px}
+</style></head>
+<body class="site-nirr">
+<header class="site"><div class="wrap"><a class="brand" href="../index.html">国立離力研究所</a><span class="tag">研究報告</span></div></header>
+<nav class="crumbs"><div class="wrap"><a href="../index.html">国立離力研究所</a>　›　論文</div></nav>
+<main><div class="wrap">
+<p class="kind">原著論文</p>
+<h1>声に出すことは離力の準備になるか ― 数を唱える条件と離力を出すまでの時間 ―</h1>
+<p class="sub">Does vocalization prepare the body for riryoku? Counting aloud and the latency to emit a riryoku wave</p>
+<dl class="meta"><dt>著者</dt><dd>早瀬 真琴¹，イルザ・ホルムヴィク²</dd><dt>所属</dt><dd>¹国立離力研究所 身体機能部　²大学 保健学部 言語聴覚学科</dd><dt>掲載</dt><dd>『国立離力研究所 研究報告』第89巻 第1号，54–67（統1177年）</dd><dt>受付</dt><dd>統1176年8月20日</dd><dt>受理</dt><dd>統1177年1月9日</dd><dt>キーワード</dt><dd>発声，準備動作，反応時間，呼吸，離力波</dd></dl>
+<h3>要旨</h3>
+<p>離力を使う前に数を唱える習慣が，離力を出すまでの時間に関わるかを調べた。成人60人に，(1) 声に出して1から5まで数える，(2) 声に出さずに数える，(3) 何もしない，の三条件の後で合図に合わせて一定の強さの離力波を出させ，合図から離力計が基準の強さに達するまでの時間を測った。声に出して数えた条件では平均1.6秒で，何もしない条件（2.3秒）よりおよそ3割短かった。声に出さずに数えた条件は2.1秒であった。呼吸と発声の一定のリズムが，離力を出す身体の状態に入る助けになると考えられる。</p>
+<h3>１．はじめに</h3>
+<p>離力を使う前に，声に出して数を数えたり，決まった言葉を唱えたりする人は少なくない。こうした習慣は子どものころに教わることが多く，競技の選手の間でも広く見られる。しかし，声を出すことが離力の出しやすさに実際に関わるのかは，ほとんど調べられてこなかった。</p>
+<p>声を出すときには，息を吸って吐き，声帯を震わせ，舌や唇を動かし，自分の声を耳で聞く。これらを一定のリズムで繰り返すことで，身体の状態が整うことはほかの運動でも知られている。離力を出すときにも同じことが起きているなら，声に出した場合と出さない場合とで，離力を出すまでの時間に差が出るはずである。</p>
+<p>本研究では，成人を対象に，声に出して数える条件，声に出さずに数える条件，何もしない条件の三つで，離力を出すまでの時間を比べた。</p>
+<h3>２．方法</h3>
+<h4>2.1 参加者</h4>
+<p>日常的に離力を使う成人60人（男性29人，女性31人，平均年齢34.8歳）が参加した。参加者には研究の目的と方法を説明し，書面で同意を得た。本研究は国立離力研究所の倫理審査委員会の承認を受けた（承認番号 R1176-012）。</p>
+<h4>2.2 手続き</h4>
+<p>参加者は離力計から1 mの位置に座り，(1) 声に出して1から5まで数える，(2) 声に出さずに同じ速さで数える，(3) 何もせずに5秒待つ，のいずれかの後で合図の音を聞き，できるだけ早く一定の強さの離力波を出した。三つの条件を各10回，順序を入れ替えて行った。</p>
+<h4>2.3 測定</h4>
+<p>合図から，離力計の値が基準の強さ（0.2リル）に達するまでの時間を0.01秒単位で測った。条件ごとに参加者の平均を求め，対応のある分散分析で比べた。</p>
+<h3>３．結果</h3>
+<figure class="chart" role="img" aria-label="離力を出すまでの時間（秒）"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 164" width="100%" style="display:block;max-width:640px;margin:0 auto;font-family:inherit"><text x="224" y="39.0" font-size="15" fill="var(--fg)" text-anchor="end">声に出して数える</text><rect x="236" y="22" width="203.5" height="24" fill="var(--accent)"/><text x="447.5" y="39.0" font-size="15" fill="var(--fg)">1.6秒</text><text x="224" y="79.0" font-size="15" fill="var(--fg)" text-anchor="end">声に出さずに数える</text><rect x="236" y="62" width="267.1" height="24" fill="var(--accent)"/><text x="511.1" y="79.0" font-size="15" fill="var(--fg)">2.1秒</text><text x="224" y="119.0" font-size="15" fill="var(--fg)" text-anchor="end">何もしない</text><rect x="236" y="102" width="292.6" height="24" fill="var(--accent)"/><text x="536.6" y="119.0" font-size="15" fill="var(--fg)">2.3秒</text><line x1="236" y1="14" x2="236" y2="134" stroke="var(--fg)" stroke-width="1.2"/></svg><figcaption>図1　条件ごとの平均。声に出して数えると，何もしない条件よりおよそ3割短い。</figcaption></figure>
+<div class="note"><p>本文の続き（3.1以降，考察，文献）は冊子版に掲載。</p></div>
+</div></main>
+<footer class="site"><div class="wrap"><span>国立離力研究所</span><a class="mark" href="../../_/index.html" title="※">※</a></div></footer>
+</body></html>

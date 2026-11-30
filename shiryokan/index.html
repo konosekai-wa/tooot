@@ -62,6 +62,17 @@ footer.site{border-top:1px solid var(--rule);font-size:12.5px;color:var(--muted)
 footer.site .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:28px}
 footer.site a.mark{color:var(--muted);opacity:.55;font-size:12px;padding:6px 8px}
 footer.site a.mark:hover{opacity:1;text-decoration:none}
+/* 古文書の縦書き（第5回） */
+.kosho{background:#e9e1cc;color:#2a251d;font-family:"Hiragino Mincho ProN","Yu Mincho",serif;padding:28px 24px;margin:8px 0 24px;display:flex;flex-direction:row-reverse;gap:22px;overflow-x:auto;box-shadow:inset 0 0 40px rgba(120,90,40,.18)}
+.kosho .v{writing-mode:vertical-rl;text-orientation:upright;font-size:15px;color:#6a5d48;letter-spacing:.1em;max-height:440px}
+.kosho .v.big{font-size:28px;color:#2a251d;letter-spacing:.06em;line-height:1.5}
+.viewer{background:#1e1f21;margin:6px 0 22px}
+.viewer .vt{display:flex;flex-wrap:wrap;gap:6px 20px;padding:9px 14px;background:#2b2c2f;color:#bbb;font-size:13.5px}
+.viewer .vt span:nth-last-child(2){margin-left:auto}
+.viewer img{display:block;width:100%;height:auto}
+.viewer .th{display:flex;gap:8px;padding:10px 14px}
+.viewer .th i{width:72px;height:40px;background:#cdbf9c}.viewer .th i:first-child{outline:2px solid #4c8bd6}
+.honkoku{background:#f6f4ee;border:1px solid var(--rule);padding:16px 20px;font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:17px;line-height:2}
 /* 紙の資料（第1回の直した後の画面に合わせた。11月20日） */
 .sheet{background:#55595e;padding:14px 18px 22px;margin:6px 0 28px;border-radius:2px}
 .sheet .vt{display:flex;flex-wrap:wrap;gap:4px 18px;color:#e3e5e8;font-family:"Hiragino Sans",sans-serif;font-size:12.5px;margin:0 0 12px;letter-spacing:.02em}
@@ -108,7 +119,7 @@ h1{font-size:24px}
 <header class="site"><div class="wrap"><a class="brand" href="index.html">国立歴史資料館</a><span class="tag">デジタルアーカイブ</span></div></header>
 
 <main><div class="wrap">
-<p class="kind">一覧</p><h1>デジタルアーカイブ</h1><p class="sub">国立歴史資料館が所蔵する古文書・記録を、画像と目録・翻刻とともに公開しています。</p><ul class="list"><li><span class="k">古文書</span><a class="t" href="0412-03.html">気の用い方につき定書</a><span class="y">統以前（推定）</span></li></ul>
+<p class="kind">一覧</p><h1>デジタルアーカイブ</h1><p class="sub">国立歴史資料館が所蔵する古文書・記録を、画像と目録・翻刻とともに公開しています。</p><ul class="list"><li><span class="k">古文書</span><a class="t" href="0412-03.html">気の用い方につき定書</a><span class="y">統以前（推定）</span></li><li><span class="k">図書</span><a class="t" href="0562-denseki-hou.html">伝石砲 取扱教範</a><span class="y">統562年</span></li></ul>
 </div></main>
 <footer class="site"><div class="wrap"><span>国立歴史資料館</span><a class="mark" href="../_/index.html" title="※">※</a></div></footer>
 </body></html>
